@@ -1,0 +1,18 @@
+Mode:1
+Project Name:Test_Project_1
+Shot Offset:4
+Geophone Interval:2
+Number of Channels:12
+Ch.	Dist.	P	S	Layer No
+1	4	10	16	1
+2	6	15	24	1
+3	8	19	30	2
+4	10	23	36	2
+5	12	27	42	2
+6	14	31	48	2
+7	16	35	54	2
+8	18	37	57	3
+9	20	39	60	3
+10	22	41	63	3
+11	24	43	66	3
+12	26	45	69	3
